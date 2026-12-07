@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+<img src="assets/profile.png" alt="Sako-DIY" width="180" />
+
 <!--
 **Sakoda1066/Sakoda1066** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
